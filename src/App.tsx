@@ -1,15 +1,11 @@
 function App() {
   return (
-    <div>
-      <span
-        style={{
-          display: "inline-block",
-          margin: 16,
-          fontFamily: `Lato,"Lucida Grande",Tahoma,"Segoe UI","Roboto","Oxygen","Ubuntu","Cantarell","Fira Sans","Droid Sans","Helvetica Neue",Sans-Serif`,
-        }}
-      >
-        Sample text
-      </span>
+    <div style={{ margin: 16 }}>
+      <div>Lato</div>
+      <div style={{ fontWeight: 300 }}>Lato - 300</div>
+      <div style={{ fontWeight: 400 }}>Lato - 400</div>
+      <div style={{ fontWeight: 700 }}>Lato - 700</div>
+      <div style={{ fontWeight: 900 }}>Lato - 900</div>
     </div>
   );
 }
